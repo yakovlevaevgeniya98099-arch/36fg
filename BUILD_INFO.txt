@@ -1,0 +1,28 @@
+ToolLens Mobile
+================
+Version: 1.0.5
+Build date: 2026-12-04
+Catalog snapshot: 2026-12-02
+Last verification in snapshot: 2026-12-03
+
+Contents
+--------
+- PWA (installable, offline after first load)
+- Single-file edition: ToolLens-Mobile.html
+- 105 tools, 163 knowledge-base entries, 8 playbooks, 24 legal rules, 50 command templates
+- Mobile UI: Aurora Glass + Focus Mode
+- Cases with local evidence storage and JSON export
+
+Verified
+--------
+- JavaScript syntax checks: app.js, engine.js, sw.js
+- Offline engine queries: username, company, image, domain, telegram, archive, email, phone
+- Headless Chrome at 390x844: home, search, tool, playbook, library, article, brief, cases, more
+- Service worker: cache v1.0.4, offline reload, offline search
+- Single-file edition loaded from file:// with no server
+
+Notes
+-----
+- Legal Shield is a risk classifier, not a legal opinion.
+- Statuses and Trust Scores are a snapshot; no live checks.
+- External tool links require internet.
